@@ -1,15 +1,15 @@
 {
   "status": "warning",
-  "checked_at": "2026-11-26T01:32:47Z",
+  "checked_at": "2026-11-29T15:02:08Z",
   "issues": [
-    "Missing Cantonese team names (6): Ferencvarosi TC, GNK Dinamo Zagreb, Jagiellonia Bialystok, Levski Sofia, Omonia Nicosia, Sparta Praha"
+    "Missing Cantonese team names (1): Deportivo A Coruna"
   ],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-11-26T01:32:47Z",
-      "events_count": 43,
-      "message": "Fetched 43 events"
+      "last_fetch": "2026-11-29T15:02:08Z",
+      "events_count": 14,
+      "message": "Fetched 14 events"
     },
     "the_odds_api": {
       "status": "warning",
@@ -22,7 +22,7 @@
     "football_data": {
       "status": "healthy",
       "finished_matches_count": 2300,
-      "sharp_ah_count": 43
+      "sharp_ah_count": 175
     }
   }
 }
