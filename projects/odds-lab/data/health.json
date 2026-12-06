@@ -1,13 +1,13 @@
 {
   "status": "healthy",
-  "checked_at": "2026-12-06T05:47:00Z",
+  "checked_at": "2026-12-06T15:14:27Z",
   "issues": [],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-12-06T05:47:00Z",
-      "events_count": 28,
-      "message": "Fetched 28 events"
+      "last_fetch": "2026-12-06T15:14:27Z",
+      "events_count": 21,
+      "message": "Fetched 21 events"
     },
     "the_odds_api": {
       "status": "healthy",
