@@ -1,11 +1,13 @@
 {
-  "status": "healthy",
-  "checked_at": "2026-12-06T15:14:27Z",
-  "issues": [],
+  "status": "warning",
+  "checked_at": "2026-12-06T23:55:09Z",
+  "issues": [
+    "Missing Cantonese team names (1): LASK Linz"
+  ],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-12-06T15:14:27Z",
+      "last_fetch": "2026-12-06T23:55:09Z",
       "events_count": 21,
       "message": "Fetched 21 events"
     },
