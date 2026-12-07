@@ -1,9 +1,9 @@
 {
-  "last_run_utc": "2026-12-06",
-  "last_run_timestamp": "2026-12-06T05:47:16Z",
-  "requests_remaining": 324,
-  "requests_used": 176,
+  "last_run_utc": "2026-12-07",
+  "last_run_timestamp": "2026-12-07T06:10:42Z",
+  "requests_remaining": 292,
+  "requests_used": 208,
   "status": "success",
-  "message": "Successfully fetched 125 matches across 8 leagues",
-  "cached_events_count": 125
+  "message": "Successfully fetched 144 matches across 8 leagues",
+  "cached_events_count": 144
 }
