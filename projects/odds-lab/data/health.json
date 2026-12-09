@@ -1,15 +1,15 @@
 {
   "status": "warning",
-  "checked_at": "2026-12-09T03:12:53Z",
+  "checked_at": "2026-12-09T19:57:17Z",
   "issues": [
     "Missing Cantonese team names (7): Ferencvarosi TC, GNK Dinamo Zagreb, Jagiellonia Bialystok, LASK Linz, Levski Sofia, Omonia Nicosia, Sparta Praha"
   ],
   "sources": {
     "macau_slot": {
       "status": "healthy",
-      "last_fetch": "2026-12-09T03:12:53Z",
-      "events_count": 31,
-      "message": "Fetched 31 events"
+      "last_fetch": "2026-12-09T19:57:17Z",
+      "events_count": 49,
+      "message": "Fetched 49 events"
     },
     "the_odds_api": {
       "status": "healthy",
